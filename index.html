@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO ===== -->
+  <title>Hassan Yusoofzai — Graphic & UI/UX Designer</title>
+  <meta name="description" content="Hassan Yusoofzai is a professional graphic and UI/UX designer with 2+ years of experience crafting premium brand identities, logos, websites, thumbnails and social creatives that convert." />
+  <meta name="keywords" content="Hassan Yusoofzai, UI/UX designer, graphic designer, logo design, brand identity, website design, thumbnail designer, freelance designer" />
+  <meta name="author" content="Hassan Yusoofzai" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://hassanyusoofzai.com/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hassan Yusoofzai — Graphic & UI/UX Designer" />
+  <meta property="og:description" content="Premium brand identities, UI/UX, logos, thumbnails and social creatives. 2+ years turning ideas into designs that convert." />
+  <meta property="og:image" content="assets/projects/website-1.jpg" />
+  <meta property="og:url" content="https://hassanyusoofzai.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hassan Yusoofzai — Graphic & UI/UX Designer" />
+  <meta name="twitter:description" content="Premium brand identities, UI/UX, logos and creatives that convert." />
+  <meta name="twitter:image" content="assets/projects/website-1.jpg" />
+  <meta name="theme-color" content="#0e0d0b" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Fonts: Clash Display + Satoshi (Fontshare) + Fraunces (editorial accent) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&display=swap" rel="stylesheet" />
+
+  <!-- Locomotive Scroll -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Structured data: Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hassan Yusoofzai",
+    "jobTitle": "Graphic & UI/UX Designer",
+    "description": "Professional graphic and UI/UX designer with 2+ years of experience in brand identity, logos, websites, thumbnails and social creatives.",
+    "url": "https://hassanyusoofzai.com/",
+    "knowsAbout": ["UI/UX Design", "Brand Identity", "Logo Design", "Web Design", "Typography", "Thumbnail Design"],
+    "email": "mailto:hassanyusoofzai1981@gmail.com",
+    "telephone": "+923130820272",
+    "sameAs": []
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Global background: gradient field + blueprint column lines -->
+  <div class="site-bg" aria-hidden="true">
+    <span class="blob blob--1"></span>
+    <span class="blob blob--2"></span>
+    <span class="blob blob--3"></span>
+  </div>
+  <div class="site-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <!-- Grain + custom cursor -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Page loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__count" id="loaderCount">0</span>
+      <span class="loader__label">Hassan Yusoofzai</span>
+    </div>
+  </div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__logo" data-cursor="hover" aria-label="Hassan Yusoofzai — home">
+      <svg viewBox="0 0 48 32" width="42" height="28" role="img" aria-hidden="true">
+        <path d="M2 2 V30 M2 16 H18 M18 2 V30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/>
+        <path d="M28 2 L37 15 L46 2 M37 15 V30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/>
+      </svg>
+      <span class="nav__logo-text">Hassan<em>.</em></span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#work" data-cursor="hover">Work</a>
+      <a href="#skills" data-cursor="hover">Skills</a>
+      <a href="#process" data-cursor="hover">Process</a>
+      <a href="#about" data-cursor="hover">About</a>
+      <a href="#contact" class="nav__cta" data-cursor="hover">Let's talk <span>&#8599;</span></a>
+    </nav>
+
+    <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ===== SCROLL CONTAINER ===== -->
+  <main id="scroll" data-scroll-container>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero" data-scroll-section>
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__glow"></div>
+        <div class="hero__grid"></div>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__top" data-hero-fade>
+          <span class="hero__tag"><span class="dot"></span> Available for freelance — 2026</span>
+          <span class="hero__loc">Based worldwide · Remote</span>
+        </div>
+
+        <h1 class="hero__title" aria-label="Hassan Yusoofzai">
+          <span class="line"><span class="word" data-split>Hassan</span></span>
+          <span class="line"><span class="word word--serif" data-split>Yusoofzai</span></span>
+        </h1>
+
+        <div class="hero__meta">
+          <p class="hero__role" data-hero-fade>
+            Graphic &amp; <span>UI/UX Designer</span> crafting premium brands,
+            interfaces &amp; visuals that actually convert.
+          </p>
+          <div class="hero__actions" data-hero-fade>
+            <a href="#work" class="btn btn--solid magnetic" data-cursor="hover">
+              <span>View selected work</span>
+            </a>
+            <a href="#contact" class="btn btn--ghost magnetic" data-cursor="hover">
+              <span>Start a project</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marquee of services -->
+      <div class="hero__marquee" data-scroll data-scroll-speed="1" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Brand Identity</span><em>&#9679;</em><span>UI / UX</span><em>&#9679;</em>
+          <span>Logo Design</span><em>&#9679;</em><span>Web Design</span><em>&#9679;</em>
+          <span>Thumbnails</span><em>&#9679;</em><span>Social Creatives</span><em>&#9679;</em>
+          <span>Book Covers</span><em>&#9679;</em><span>Apparel</span><em>&#9679;</em>
+          <span>Brand Identity</span><em>&#9679;</em><span>UI / UX</span><em>&#9679;</em>
+          <span>Logo Design</span><em>&#9679;</em><span>Web Design</span><em>&#9679;</em>
+          <span>Thumbnails</span><em>&#9679;</em><span>Social Creatives</span><em>&#9679;</em>
+          <span>Book Covers</span><em>&#9679;</em><span>Apparel</span><em>&#9679;</em>
+        </div>
+      </div>
+
+      <a href="#work" class="hero__scroll" data-cursor="hover" aria-label="Scroll to work">
+        <span>Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats" data-scroll-section>
+      <div class="wrap stats__grid">
+        <div class="stat" data-reveal>
+          <span class="stat__num" data-count="2" data-suffix="+">0</span>
+          <span class="stat__label">Years of<br>experience</span>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat__num" data-count="120" data-suffix="+">0</span>
+          <span class="stat__label">Projects<br>delivered</span>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat__num" data-count="60" data-suffix="+">0</span>
+          <span class="stat__label">Happy<br>clients</span>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat__num" data-count="6" data-suffix="">0</span>
+          <span class="stat__label">Design<br>disciplines</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORK / PROJECTS ===== -->
+    <section class="work" id="work" data-scroll-section>
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <span class="sec-head__idx">01 — Selected Work</span>
+          <h2 class="sec-head__title">A cross-section of<br><span class="serif">things I've made.</span></h2>
+        </div>
+
+        <div class="work__tabs" id="workTabs" role="tablist" aria-label="Filter projects"></div>
+        <div class="work__grid" id="workGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills" id="skills" data-scroll-section>
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <span class="sec-head__idx">02 — Capabilities</span>
+          <h2 class="sec-head__title">Skills sharpened<br><span class="serif">over every brief.</span></h2>
+        </div>
+        <div class="skills__grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== PROCESS ===== -->
+    <section class="process" id="process" data-scroll-section>
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <span class="sec-head__idx">03 — How I work</span>
+          <h2 class="sec-head__title">A tailored process<br><span class="serif">for every deliverable.</span></h2>
+        </div>
+
+        <div class="process__switch" id="processSwitch" role="tablist" aria-label="Choose a process"></div>
+        <div class="process__panel" id="processPanel"></div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="quotes" id="about" data-scroll-section>
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <span class="sec-head__idx">04 — Kind words</span>
+          <h2 class="sec-head__title">What clients<br><span class="serif">say afterwards.</span></h2>
+        </div>
+      </div>
+      <div class="quotes__marquee" id="quotesMarquee" aria-label="Client testimonials"></div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta" data-scroll-section>
+      <div class="wrap cta__inner">
+        <p class="cta__idx" data-reveal>05 — Let's build</p>
+        <h2 class="cta__title" data-reveal>
+          Got a project<br>
+          <span class="serif">in mind?</span>
+        </h2>
+        <a href="#contact" class="cta__link magnetic" data-cursor="hover">
+          <span class="cta__link-label">Start a project</span>
+          <span class="cta__link-arrow">&#8599;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact" data-scroll-section>
+      <div class="wrap contact__grid">
+        <div class="contact__intro" data-reveal>
+          <span class="sec-head__idx">06 — Contact</span>
+          <h2 class="contact__title">Let's make<br><span class="serif">something great.</span></h2>
+          <ul class="contact__list">
+            <li><span>Email</span><a href="mailto:hassanyusoofzai1981@gmail.com" data-cursor="hover">hassanyusoofzai1981@gmail.com</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/923130820272" target="_blank" rel="noopener" data-cursor="hover">+92 313 0820272 &#8599;</a></li>
+            <li><span>Socials</span>
+              <div class="contact__socials">
+                <a href="#" data-cursor="hover">Instagram</a>
+                <a href="#" data-cursor="hover">Dribbble</a>
+                <a href="#" data-cursor="hover">LinkedIn</a>
+                <a href="#" data-cursor="hover">Behance</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form" id="contactForm" data-reveal novalidate>
+          <div class="field">
+            <input type="text" id="name" name="name" required placeholder=" " />
+            <label for="name">Your name</label>
+          </div>
+          <div class="field">
+            <input type="email" id="email" name="email" required placeholder=" " />
+            <label for="email">Email address</label>
+          </div>
+          <div class="field">
+            <select id="budget" name="budget">
+              <option value="">Project type</option>
+              <option>Logo &amp; Brand identity</option>
+              <option>Website / UI·UX</option>
+              <option>Thumbnails / Social</option>
+              <option>Print / Apparel</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+            <label for="message">Tell me about it</label>
+          </div>
+          <button type="submit" class="btn btn--solid btn--full magnetic" data-cursor="hover">
+            <span id="submitLabel">Send message</span>
+          </button>
+          <p class="contact__note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" data-scroll-section>
+      <div class="footer__marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Let's work together</span><em>&#10022;</em>
+          <span>Let's work together</span><em>&#10022;</em>
+          <span>Let's work together</span><em>&#10022;</em>
+          <span>Let's work together</span><em>&#10022;</em>
+        </div>
+      </div>
+      <div class="wrap footer__grid">
+        <div class="footer__brand">
+          <span class="footer__mark">HY</span>
+          <p>Graphic &amp; UI/UX designer building premium brands and interfaces since 2024.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#work" data-cursor="hover">Work</a>
+          <a href="#skills" data-cursor="hover">Skills</a>
+          <a href="#process" data-cursor="hover">Process</a>
+          <a href="#contact" data-cursor="hover">Contact</a>
+        </nav>
+        <div class="footer__meta">
+          <a href="#hero" class="footer__top" data-cursor="hover">Back to top &#8593;</a>
+          <span>&copy; <span id="year"></span> Hassan Yusoofzai</span>
+          <span class="footer__credit">Designed &amp; built with intent.</span>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/923130820272" target="_blank" rel="noopener" class="wa-fab" data-cursor="hover" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.29-.15-1.71-.84-1.97-.94-.26-.1-.46-.15-.65.15-.19.29-.74.94-.91 1.13-.17.19-.34.22-.62.07-.29-.15-1.22-.45-2.32-1.43-.86-.77-1.44-1.71-1.6-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.65-1.57-.89-2.15-.24-.57-.48-.49-.65-.5l-.56-.01c-.19 0-.51.07-.77.36-.26.29-1.01.99-1.01 2.41 0 1.42 1.04 2.8 1.18 2.99.15.19 2.05 3.13 4.96 4.39.69.3 1.23.48 1.65.61.69.22 1.32.19 1.82.12.56-.08 1.71-.7 1.95-1.37.24-.67.24-1.25.17-1.37-.07-.12-.26-.19-.55-.34m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.45-4.44 9.88-9.9 9.88m8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.49-8.42"/></svg>
+  </a>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
